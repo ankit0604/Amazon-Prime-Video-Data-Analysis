@@ -4,9 +4,7 @@
 
 ## 📌 Project Overview
 
-This project analyzes a dataset containing information about movies and TV shows available on Amazon Prime Video.  
-Using SQL, the goal is to extract valuable insights, explore trends, and answer business-related questions based on the data.  
-The analysis can assist Amazon Prime in content strategy, viewer preferences, and market trends.
+This project analyzes a dataset containing information about movies and TV shows available on Amazon Prime Video. Using SQL, the goal is to extract valuable insights, explore trends, and answer business-related questions based on the data. The analysis can assist Amazon Prime in content strategy, viewer preferences, and market trends.
 
 ---
 
@@ -154,16 +152,16 @@ From the analysis, the following key findings emerged:
 
 ## 📌 Conclusions
 
-The insights gathered from this analysis can guide Amazon Prime’s content acquisition strategy, focusing on the most popular genres and countries with the highest demand.  
-There is a clear trend of increasing TV show content in recent years, which may reflect the changing preferences of viewers for long-form content.  
-Regional content diversity is a crucial factor in attracting and retaining users, indicating the need for localized content in specific countries.
+- The insights gathered from this analysis can guide Amazon Prime’s content acquisition strategy, focusing on the most popular genres and countries with the highest demand. - There is a clear trend of increasing TV show content in recent years, which may reflect the changing preferences of viewers for long-form content.  
+- Regional content diversity is a crucial factor in attracting and retaining users, indicating the need for localized content in specific countries.
 
 ---
 
 ## 🚀 Future Work
 
-Extend the analysis by integrating user reviews and ratings to obtain deeper insights into viewer preferences.  
-Perform a comparative analysis between Amazon Prime and other streaming platforms to identify competitive advantages and content gaps.  
-Investigate viewer engagement metrics (e.g., views, watch time) to understand which content drives the most user interaction.
+- Extend the analysis by integrating user reviews and ratings to obtain deeper insights into viewer preferences.  
+- Perform a comparative analysis between Amazon Prime and other streaming platforms to identify competitive advantages and content gaps.  
+- Investigate viewer engagement metrics (e.g., views, watch time) to understand which content drives the most user interaction.
 
 ---
+
