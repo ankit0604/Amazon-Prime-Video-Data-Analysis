@@ -152,7 +152,8 @@ From the analysis, the following key findings emerged:
 
 ## 📌 Conclusions
 
-- The insights gathered from this analysis can guide Amazon Prime’s content acquisition strategy, focusing on the most popular genres and countries with the highest demand. - There is a clear trend of increasing TV show content in recent years, which may reflect the changing preferences of viewers for long-form content.  
+- The insights gathered from this analysis can guide Amazon Prime’s content acquisition strategy, focusing on the most popular genres and countries with the highest demand.
+- There is a clear trend of increasing TV show content in recent years, which may reflect the changing preferences of viewers for long-form content.  
 - Regional content diversity is a crucial factor in attracting and retaining users, indicating the need for localized content in specific countries.
 
 ---
@@ -164,4 +165,5 @@ From the analysis, the following key findings emerged:
 - Investigate viewer engagement metrics (e.g., views, watch time) to understand which content drives the most user interaction.
 
 ---
+
 
